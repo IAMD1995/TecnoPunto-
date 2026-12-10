@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TecnoPunto | Carrito</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="contenedor">
+    <h1>Mi carrito</h1>
+    <p id="estado" class="estado" hidden></p>
+    <p id="error" class="mensaje-error" hidden></p>
+
+    <section id="lista" class="carrito-lista"></section>
+
+    <section id="resumen" class="carrito-resumen" hidden>
+      <p class="total">Total: <strong id="total">RD$ 0.00</strong></p>
+      <div class="acciones">
+        <button type="button" id="btn-vaciar" class="btn btn-claro">Vaciar carrito</button>
+        <button type="button" id="btn-pedido" class="btn btn-acento">Realizar pedido</button>
+      </div>
+    </section>
+  </main>
+
+  <div id="aviso" class="aviso" hidden></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/carrito.js"></script>
+</body>
+</html>

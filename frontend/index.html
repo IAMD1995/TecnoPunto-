@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TecnoPunto | Catálogo</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="contenedor">
+    <section class="portada">
+      <h1>Tecnología y accesorios</h1>
+      <p>Todo lo que necesitas para tu computadora, en un solo lugar.</p>
+    </section>
+
+    <section class="filtros">
+      <div class="campo">
+        <label for="buscar">Buscar por nombre</label>
+        <input type="search" id="buscar" placeholder="Ej.: mouse">
+      </div>
+      <div class="campo">
+        <label for="categoria">Categoría</label>
+        <select id="categoria">
+          <option value="">Todas las categorías</option>
+        </select>
+      </div>
+    </section>
+
+    <p id="estado" class="estado">Cargando productos...</p>
+    <section id="catalogo" class="rejilla"></section>
+  </main>
+
+  <div id="aviso" class="aviso" hidden></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/catalogo.js"></script>
+</body>
+</html>
